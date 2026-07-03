@@ -18,11 +18,12 @@ Sub RunMonthlyImport()
 
     basePath = ThisWorkbook.Path
 
-    cmd = "python """ & basePath & "\engine\cli.py"" --inbox """ & basePath & _
+    cmd = "python -m engine.cli --inbox """ & basePath & _
           "\Inbox"" --master """ & basePath & "\master_building_list.xlsx"" --period """ & _
           period & """ --outdir """ & basePath & "\Output"""
 
     Set shellObj = CreateObject("WScript.Shell")
+    shellObj.CurrentDirectory = basePath
     exitCode = shellObj.Run(cmd, 0, True)
 
     If exitCode <> 0 Then
