@@ -1,0 +1,6 @@
+SourceFile,RawAddress,RawFee,Reason
+building_043.xlsx,3600 W 3rd St,,invalid_fee
+building_044.xlsx,410 S Alexandria Ave,not a number,invalid_fee
+building_045a.xlsx,725 S St Andrews Pl,4200,duplicate
+building_045b.xlsx,725 S St Andrews Pl,4200,duplicate
+building_999.xlsx,999 Unknown Ave,4500,unmatched_address
