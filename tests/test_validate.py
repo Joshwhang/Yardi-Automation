@@ -27,3 +27,19 @@ def test_rejects_non_numeric_text():
 
 def test_rejects_empty_string():
     assert validate_fee("") == (False, None)
+
+
+def test_rejects_nan_float():
+    assert validate_fee(float("nan")) == (False, None)
+
+
+def test_rejects_nan_string():
+    assert validate_fee("nan") == (False, None)
+
+
+def test_rejects_inf_float():
+    assert validate_fee(float("inf")) == (False, None)
+
+
+def test_rejects_inf_string():
+    assert validate_fee("inf") == (False, None)

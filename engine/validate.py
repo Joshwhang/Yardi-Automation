@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import math
+
 
 def validate_fee(raw_fee: object) -> tuple[bool, float | None]:
     if raw_fee is None or isinstance(raw_fee, bool):
@@ -16,6 +18,6 @@ def validate_fee(raw_fee: object) -> tuple[bool, float | None]:
     else:
         return False, None
 
-    if value <= 0:
+    if not math.isfinite(value) or value <= 0:
         return False, None
     return True, value
