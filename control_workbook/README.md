@@ -19,6 +19,8 @@ This turns `engine/cli.py` into a one-click button inside Excel.
 ```
 Yardi_Fee_Import.xlsm
 master_building_list.xlsx
+engine/            (the Python package directory)
+requirements.txt
 Inbox/
   building_001.xlsx
   building_002.xlsx

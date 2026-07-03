@@ -19,6 +19,7 @@ Jamison Properties data is used anywhere in this repo.
    - flags anything unmatched, invalid, or duplicated for manual review
    - writes `Output/yardi_import_<period>.csv` (clean, ready to import) and
      `Output/review_log_<period>.csv` (anything needing a human)
+   Note: the Period column in the output reflects each source file's own period value; the `--period` argument is used only to name the output files.
 4. A summary popup reports how many buildings were processed cleanly vs.
    flagged.
 
@@ -38,6 +39,8 @@ pip install -r requirements.txt
 pytest                 # run the automated test suite
 python sample_data/generate_sample_data.py   # regenerate the demo dataset
 ```
+
+(If `python` or `pytest` aren't on your PATH, use `python3` and `python3 -m pytest` instead.)
 
 See `control_workbook/README.md` for wiring up the Excel button.
 
